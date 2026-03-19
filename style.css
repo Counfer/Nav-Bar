@@ -1,0 +1,55 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #333;;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 20px;
+}
+.navbar .logo{
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+.menu a{
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+.menu a:hover{
+    color: hsl(9, 100%, 64%);
+}
+.content{
+    padding: 20px;
+    text-align: center;
+}
+.content p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: hsl(9, 97%, 72%);
+}
+.content h1{
+    color: hsl(9, 100%, 62%);
+}
+.content h2{
+    color: hsl(9, 100%, 62%);
+    font-size: 30px;
+}
+footer{
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+.content a {
+    color: hsl(9, 100%, 62%);
+    text-decoration: wavy;
+}
